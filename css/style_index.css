@@ -151,6 +151,10 @@ body {
     height: 100%;
 }
 
+.hero-image img {
+    object-position: center 38%;
+}
+
 /* SHARED SECTION */
 .intro-section,
 .knowledge-section,
